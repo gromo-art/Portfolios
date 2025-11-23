@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>RectorVFX — Video Editing & Portfolio</title>
+  <meta name="description" content="Video editing services — portfolio, process, FAQ and contact." />
+  <style>
+    :root{--bg:#0f1724;--muted:#94a3b8;--accent:#06b6d4;--card:#0b1220;--glass:rgba(255,255,255,0.03)}
+    *{box-sizing:border-box}
+    body{margin:0;font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial;color:#e6eef6;background:linear-gradient(180deg,#001320 0%,var(--bg) 60%);-webkit-font-smoothing:antialiased}
+    .container{max-width:1100px;margin:0 auto;padding:36px}
+    header{display:flex;justify-content:space-between;align-items:center;padding:12px 0}
+    .logo{font-weight:700;letter-spacing:1px}
+    nav a{color:var(--muted);text-decoration:none;margin-left:18px;font-size:14px}
+    .hero{display:grid;grid-template-columns:1fr 360px;gap:28px;align-items:center;margin-top:28px}
+    .hero-left h1{font-size:48px;line-height:1;color:#fff;margin:0}
+    .hero-left p{color:var(--muted);margin:18px 0 24px}
+    .btn{display:inline-block;padding:12px 20px;background:var(--accent);color:#042027;border-radius:10px;text-decoration:none;font-weight:600}
+    .card{background:var(--card);padding:18px;border-radius:12px;box-shadow:0 6px 24px rgba(2,6,23,0.6)}
+    .portfolio{margin-top:38px;display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px}
+    .thumb{height:150px;background:linear-gradient(90deg,#123 0%,#234 100%);border-radius:8px;display:flex;align-items:center;justify-content:center;color:#d6eaf2;font-weight:700}
+    .process{margin-top:42px;color:var(--muted)}
+    .steps{display:flex;gap:14px;flex-wrap:wrap;margin-top:12px}
+    .step{background:var(--glass);padding:18px;border-radius:10px;min-width:180px}
+    .faq{margin-top:30px}
+    footer{margin-top:42px;color:var(--muted);font-size:14px;padding:18px 0}
+    @media (max-width:880px){.hero{grid-template-columns:1fr;}.hero-left h1{font-size:36px}.hero{gap:18px}}
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="logo">RectorVFX</div>
+      <nav>
+        <a href="#portfolio">Portfolio</a>
+        <a href="#process">Process</a>
+        <a href="#faq">FAQ</a>
+        <a href="https://wa.me/8801601530706">Work with me</a>
+      </nav>
+    </header>
+
+    <section class="hero">
+      <div class="hero-left">
+        <h1>Make every video with Strategic+ edits</h1>
+        <p>High-impact short-form videos, YouTube edits, ads and social content — tailored to your audience and goals.</p>
+        <a class="btn" href="https://wa.me/8801601530706">Work with me</a>
+
+        <div class="card" style="margin-top:22px">
+          <strong>Explore More Edits</strong>
+          <p style="color:var(--muted);margin:8px 0 0">Click thumbnails below to preview sample edits (replace these with your exported thumbnails or video embeds).</p>
+          <div style="display:flex;gap:8px;margin-top:12px;flex-wrap:wrap">
+            <div class="thumb">Sample 01</div>
+            <div class="thumb">Sample 02</div>
+            <div class="thumb">Sample 03</div>
+          </div>
+        </div>
+      </div>
+
+      <aside>
+        <div class="card">
+          <h3 style="margin:0 0 8px">Quick facts</h3>
+          <p style="color:var(--muted);margin:0 0 12px">Fast turnaround • Revisions • Commercial use rights</p>
+          <ul style="color:var(--muted);margin:0;padding-left:20px">
+            <li>Packages for social and long-form</li>
+            <li>Custom pricing available</li>
+            <li>Samples by request</li>
+          </ul>
+        </div>
+      </aside>
+    </section>
+
+    <section id="portfolio" class="portfolio">
+      <div class="card">
+        <h3>Featured Work</h3>
+        <p style="color:var(--muted)">Click each project and replace the placeholder with your exported video or hosted embed (YouTube/Vimeo).</p>
+        <div style="display:grid;grid-template-columns:repeat(2,1fr);gap:10px;margin-top:12px">
+          <div class="thumb">Project A</div>
+          <div class="thumb">Project B</div>
+          <div class="thumb">Project C</div>
+          <div class="thumb">Project D</div>
+        </div>
+      </div>
+
+      <div class="card">
+        <h3>Testimonials</h3>
+        <p style="color:var(--muted)">"Great work — delivered on time." — Client</p>
+      </div>
+
+      <div class="card">
+        <h3>Services</h3>
+        <p style="color:var(--muted)">Short edits, YouTube, Ads, Color grading, Motion graphics.</p>
+      </div>
+
+      <div class="card">
+        <h3>Contact</h3>
+        <p style="color:var(--muted)">Interested? <a href="https://wa.me/8801601530706">Message on WhatsApp</a></p>
+      </div>
+    </section>
+
+    <section id="process" class="process">
+      <h2 style="color:#fff">Process</h2>
+      <p style="color:var(--muted)">How our video editing service works for you</p>
+      <div class="steps">
+        <div class="step"><strong>01</strong><div style="margin-top:8px;color:var(--muted)">Submit Request — Share project brief & files</div></div>
+        <div class="step"><strong>02</strong><div style="margin-top:8px;color:var(--muted)">Video Editing — We edit and share drafts for revision</div></div>
+        <div class="step"><strong>03</strong><div style="margin-top:8px;color:var(--muted)">Final Delivery — Export in required formats</div></div>
+      </div>
+    </section>
+
+    <section id="faq" class="faq">
+      <h2 style="color:#fff">FAQ</h2>
+      <div class="card" style="margin-top:12px">
+        <h4 style="margin:0">What is the edit process?</h4>
+        <p style="color:var(--muted)">Discovery, Storyboard, Editing, Finalisation & Delivery.</p>
+      </div>
+      <div class="card" style="margin-top:12px">
+        <h4 style="margin:0">How will I send footage?</h4>
+        <p style="color:var(--muted)">Use Google Drive, WeTransfer or direct WhatsApp sharing.</p>
+      </div>
+      <div class="card" style="margin-top:12px">
+        <h4 style="margin:0">Can you deliver in 24 hours?</h4>
+        <p style="color:var(--muted)">Yes — for rush projects (subject to availability).</p>
+      </div>
+    </section>
+
+    <footer>
+      <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap">
+        <div>© RectorVFX • Crafted for creators</div>
+        <div style="color:var(--muted)">Made with ❤️ — Replace text & images to personalize</div>
+      </div>
+    </footer>
+  </div>
+
+  <script>
+    // Small JS: replace thumbnails with clickable modals if you add video links.
+    document.querySelectorAll('.thumb').forEach(t=>t.addEventListener('click',()=>alert('Replace this placeholder with your video embed or link.')));
+  </script>
+</body>
+</html>
